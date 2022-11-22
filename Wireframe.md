@@ -1,11 +1,17 @@
 Styling Choices
 
-Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
-Buttons
-Font Color: #32a852
-Background Color: #edf0ee
-Login/Sign Up Form
-Background Color: #fff
+* Font Family: Google Fonts Helvetica Neue", "Droid Sans", Arial, sans-serif;
+* Buttons
+- Font Color: #222222
+- Background Color: white
+- Border: #222222
 
-
+# Home Page
 <img width="847" alt="Screen Shot 2022-11-21 at 9 49 19 PM" src="https://user-images.githubusercontent.com/92122927/203239057-1ca0f8db-a6cb-4ca9-a32b-7ff04bc021ac.png">
+
+# Item Detail Section
+<img width="846" alt="Screen Shot 2022-11-21 at 10 04 26 PM" src="https://user-images.githubusercontent.com/92122927/203239589-45347052-e430-4572-b4a0-81d25f137b30.png">
+
+# Review Section
+<img width="837" alt="Screen Shot 2022-11-21 at 10 15 16 PM" src="https://user-images.githubusercontent.com/92122927/203239660-27b919e9-ad7c-460d-8b0b-698b8725a306.png">
+
