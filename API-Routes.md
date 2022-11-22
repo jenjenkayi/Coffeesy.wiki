@@ -31,7 +31,7 @@ Returns the information about the current user that is logged in.
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -57,6 +57,8 @@ Returns info of user by userId
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
         "id": 1,
         "firstName": "John",
@@ -68,7 +70,7 @@ Returns info of user by userId
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -95,6 +97,8 @@ Returns all the products.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
      "Products": [
       {
@@ -102,7 +106,7 @@ Returns all the products.
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -128,6 +132,8 @@ Returns all Products created by a specific User id
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "Products": [
       {
@@ -135,7 +141,7 @@ Returns all Products created by a specific User id
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -160,12 +166,14 @@ Returns the details of a product specified by its id.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "id": 1,
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -185,6 +193,8 @@ Returns the details of a product specified by its id.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Product couldn't be found",
       "statusCode": 404
@@ -201,10 +211,12 @@ Creates and returns a new product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
       {
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -215,6 +227,8 @@ Creates and returns a new product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "id": 1,
       "userId": 1,
@@ -233,6 +247,8 @@ Creates and returns a new product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Validation Error",
       "statusCode": 400,
@@ -258,6 +274,8 @@ Updates and returns an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
@@ -273,12 +291,14 @@ Updates and returns an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "id": 1,
       "userId": 1,
       "name": "Product Name",
       "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": $19.99,
+      "price": 19.99,
       "image": "imageurl.png",
       "category": "coffee beans",
       "quantity": 10,
@@ -291,6 +311,8 @@ Updates and returns an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Validation Error",
       "statusCode": 400,
@@ -310,6 +332,8 @@ Updates and returns an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Product couldn't be found",
       "statusCode": 404
@@ -331,6 +355,8 @@ Deletes an existing product.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Successfully deleted",
       "statusCode": 200
@@ -366,6 +392,8 @@ Returns all the reviews written by the current user.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "Reviews": [
         {
@@ -412,6 +440,7 @@ Returns all the reviews that belong to a product specified by id.
     * Content-Type: application/json
   * Body:
 
+ ```json
     {
       "Reviews": [
         {
@@ -435,6 +464,8 @@ Returns all the reviews that belong to a product specified by id.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Product couldn't be found",
       "statusCode": 404
@@ -451,6 +482,8 @@ Create and return a new review for a product specified by id.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "review": "This was awesome!",
       "stars": 5,
@@ -461,6 +494,8 @@ Create and return a new review for a product specified by id.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "id": 1,
       "userId": 1,
@@ -470,12 +505,15 @@ Create and return a new review for a product specified by id.
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36"
     }
+ ```
 
 * Error Response: Body validation errors
   * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Validation error",
       "statusCode": 400,
@@ -484,16 +522,20 @@ Create and return a new review for a product specified by id.
         "stars": "Stars must be an integer from 1 to 5",
       }
     }
+ ```
 
 * Error response: Couldn't find a product with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Product couldn't be found",
       "statusCode": 404
     }
+ ```
 
 * Error response: Review from the current user already exists for the Spot
   * Status Code: 403
@@ -520,16 +562,21 @@ Update and return an existing review.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "review": "This was awesome!",
       "stars": 5,
     }
+ ```
 
 * Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "id": 1,
       "userId": 1,
@@ -539,12 +586,15 @@ Update and return an existing review.
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
     }
+ ```
 
 * Error Response: Body validation errors
   * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Validation error",
       "statusCode": 400,
@@ -553,17 +603,20 @@ Update and return an existing review.
         "stars": "Stars must be an integer from 1 to 5",
       }
     }
+ ```
 
 * Error response: Couldn't find a Review with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Review couldn't be found",
       "statusCode": 404
     }
-
+ ```
 
 ### Delete a Review
 
@@ -581,17 +634,23 @@ Delete an existing review.
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Successfully deleted",
       "statusCode": 200
     }
+ ```
 
 * Error response: Couldn't find a Review with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
+
+ ```json
     {
       "message": "Review couldn't be found",
       "statusCode": 404
     }
+ ```
