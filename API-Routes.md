@@ -58,7 +58,7 @@ Returns info of user by userId
     * Content-Type: application/json
   * Body:
 
- ```json
+    ```json
     {
         "id": 1,
         "firstName": "John",
@@ -78,7 +78,7 @@ Returns info of user by userId
     }
   ]
 }
-
+ ```
 
 ## PRODUCTS
 
@@ -98,7 +98,7 @@ Returns all the products.
     * Content-Type: application/json
   * Body:
 
- ```json
+   ```json
     {
      "Products": [
       {
@@ -115,6 +115,7 @@ Returns all the products.
     }
   ]
 }
+ ```
 
 ### Get all Products by a UserId
 Returns all Products created by a specific User id
@@ -150,6 +151,7 @@ Returns all Products created by a specific User id
     }
   ]
 }
+ ```
 
 ### Get details of a Product from an id
 
@@ -187,6 +189,7 @@ Returns the details of a product specified by its id.
         "lastName": "Smith"
       }
     }
+ ```
 
 * Error response: Couldn't find a Product with the specified id
   * Status Code: 404
@@ -199,6 +202,7 @@ Returns the details of a product specified by its id.
       "message": "Product couldn't be found",
       "statusCode": 404
     }
+ ```
 
 ### Create a Product
 
@@ -221,6 +225,7 @@ Creates and returns a new product.
       "category": "coffee beans",
       "quantity": 10,
      }
+ ```
 
 * Successful Response
   * Status Code: 201
@@ -240,7 +245,7 @@ Creates and returns a new product.
       "quantity": 10,
       "createdAt": "2022-11-11 11:11:11",
     }
-
+ ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -261,6 +266,7 @@ Creates and returns a new product.
         "quantity": "Quantity is required",
       }
     }
+ ```
 
 ### Edit a Product
 
@@ -284,7 +290,7 @@ Updates and returns an existing product.
       "category": "coffee beans",
       "quantity": 10,
     }
-
+ ```
 
 * Successful Response
   * Status Code: 200
@@ -305,6 +311,7 @@ Updates and returns an existing product.
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
     }
+ ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -338,6 +345,7 @@ Updates and returns an existing product.
       "message": "Product couldn't be found",
       "statusCode": 404
     }
+ ```
 
 ### Delete a Product
 
@@ -361,6 +369,7 @@ Deletes an existing product.
       "message": "Successfully deleted",
       "statusCode": 200
     }
+ ```
 
 * Error response: Couldn't find a Product with the specified id
   * Status Code: 404
@@ -422,7 +431,7 @@ Returns all the reviews written by the current user.
         }
       ]
   }
-
+ ```
 
 ### Get all Reviews by a Product's id
 
@@ -458,6 +467,7 @@ Returns all the reviews that belong to a product specified by id.
           },
       ]
     }
+ ```
 
 * Error response: Couldn't find a Product with the specified id
   * Status Code: 404
@@ -470,6 +480,7 @@ Returns all the reviews that belong to a product specified by id.
       "message": "Product couldn't be found",
       "statusCode": 404
     }
+ ```
 
 ### Create a Review for a Product based on the Product's id
 
@@ -488,6 +499,7 @@ Create and return a new review for a product specified by id.
       "review": "This was awesome!",
       "stars": 5,
     }
+ ```
 
 * Successful Response
   * Status Code: 201
