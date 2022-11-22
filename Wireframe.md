@@ -6,6 +6,12 @@ Styling Choices
 - Background Color: white
 - Border: #222222
 
+# Sign Up Page
+<img width="669" alt="Screen Shot 2022-11-21 at 10 30 09 PM" src="https://user-images.githubusercontent.com/92122927/203241184-d0a1bb04-8ee4-4366-b7a2-397ead1c04c5.png">
+
+# Log In Page
+<img width="612" alt="Screen Shot 2022-11-21 at 10 27 30 PM" src="https://user-images.githubusercontent.com/92122927/203241210-8cb378b5-fefa-494c-ae5c-5f1752ebed67.png">
+
 # Home Page
 <img width="847" alt="Screen Shot 2022-11-21 at 9 49 19 PM" src="https://user-images.githubusercontent.com/92122927/203239057-1ca0f8db-a6cb-4ca9-a32b-7ff04bc021ac.png">
 
