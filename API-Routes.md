@@ -16,6 +16,7 @@ Returns the information about the current user that is logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     {
       "id": 1,
       "firstName": "John",
