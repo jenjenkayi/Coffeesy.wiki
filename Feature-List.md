@@ -18,17 +18,17 @@
 * Logged-in users can edit their own reviews.
 * Logged-in users can delete their own reviews.
 
-4. Shopping Cart
+4. Shopping Cart (Future Feature)
 * Logged-in users can view all the items in their shopping cart.
 * Logged-in users can add items to their shopping cart.
 * Logged-in users can update the quantity of the items in their shopping cart.
 * Logged-in users can delete the items from their shopping cart.
 
-5. Search
+5. Search (Future Feature)
 * Users can search for a specific product in the search bar.
 
-6. Bonus: Categories
+6. Categories (Future Feature)
 * Users can view all the products from a specific category.
 
-7. Bonus: Favorites
+7. Favorites (Future Feature)
 * Logged-in users can add an item to their favorite list.
