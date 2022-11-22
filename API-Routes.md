@@ -17,7 +17,7 @@ Returns the information about the current user that is logged in.
     * Content-Type: application/json
   * Body:
 
-    ```json
+```json
     {
       "id": 1,
       "firstName": "John",
@@ -38,8 +38,8 @@ Returns the information about the current user that is logged in.
       "createdAt": "2022-11-11 11:11:11"
        }
       ]
-   }
-   ```
+     }
+```
 
 ### Get detail of User by id
 Returns info of user by userId
@@ -58,26 +58,26 @@ Returns info of user by userId
     * Content-Type: application/json
   * Body:
 
-    ```json
+ ```json
     {
         "id": 1,
         "firstName": "John",
         "lastName": "Smith",
         "profile_picture": "profilepic.png",
         "Products": [
-      {
-      "id": 1,
-      "userId": 1,
-      "name": "Product Name",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "price": 19.99,
-      "image": "imageurl.png",
-      "category": "coffee beans",
-      "quantity": 10,
-      "createdAt": "2022-11-11 11:11:11"
+        {
+        "id": 1,
+        "userId": 1,
+        "name": "Product Name",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price": 19.99,
+        "image": "imageurl.png",
+        "category": "coffee beans",
+        "quantity": 10,
+        "createdAt": "2022-11-11 11:11:11"
+       }
+     ]
     }
-  ]
-}
  ```
 
 ## PRODUCTS
@@ -98,7 +98,7 @@ Returns all the products.
     * Content-Type: application/json
   * Body:
 
-   ```json
+```json
     {
      "Products": [
       {
@@ -112,10 +112,10 @@ Returns all the products.
       "quantity": 10,
       "createdAt": "2022-11-11 11:11:11",
       "updatedAt": "2022-11-11 11:11:11",
+      }
+     ]
     }
-  ]
-}
- ```
+```
 
 ### Get all Products by a UserId
 Returns all Products created by a specific User id
@@ -134,7 +134,7 @@ Returns all Products created by a specific User id
     * Content-Type: application/json
   * Body:
 
- ```json
+```json
     {
       "Products": [
       {
@@ -148,9 +148,9 @@ Returns all Products created by a specific User id
       "quantity": 10,
       "createdAt": "2022-11-11 11:11:11",
       "updatedAt": "2022-11-11 11:11:11",
+      }
+     ]
     }
-  ]
-}
  ```
 
 ### Get details of a Product from an id
@@ -332,7 +332,7 @@ Updates and returns an existing product.
         "quantity": "Quantity is required",
       }
     }
-    ```
+ ```
 
 * Error response: Couldn't find a Product with the specified id
   * Status Code: 404
@@ -465,6 +465,7 @@ Returns all the reviews that belong to a product specified by id.
             "firstName": "John",
             "lastName": "Smith"
           },
+        }
       ]
     }
  ```
