@@ -17,6 +17,7 @@ Returns the information about the current user that is logged in.
     * Content-Type: application/json
   * Body:
 
+    ```json
     {
       "id": 1,
       "firstName": "John",
@@ -38,6 +39,7 @@ Returns the information about the current user that is logged in.
     }
   ]
 }
+```
 
 ### Get detail of User by id
 Returns info of user by userId
