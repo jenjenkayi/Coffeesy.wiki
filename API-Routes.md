@@ -36,10 +36,10 @@ Returns the information about the current user that is logged in.
       "category": "coffee beans",
       "quantity": 10,
       "createdAt": "2022-11-11 11:11:11"
-    }
-  ]
-}
-```
+       }
+      ]
+   }
+   ```
 
 ### Get detail of User by id
 Returns info of user by userId
