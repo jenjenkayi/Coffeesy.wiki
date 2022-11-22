@@ -8,7 +8,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/user/current
+  * URL: /api/users/current
   * Body: none
 
 * Successful Response
