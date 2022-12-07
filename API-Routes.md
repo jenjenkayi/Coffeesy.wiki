@@ -669,3 +669,240 @@ Delete an existing review.
  ```
 
 ## CART
+
+### Get All Cart Items of the Current User
+
+Returns all the cart items added by the current user.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/cartItems/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "Cart": [
+        {
+          "id": 1,
+          "userId": 1,
+          "productId": 1,
+          "quantity": 1,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+          },
+          "Product": {
+            "id": 2,
+            "userId": 2,
+            "name": "Product Name",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "price": 19.99,
+            "image": "imageurl.png",
+            "category": "coffee beans",
+            "quantity": 10,
+          },
+        }
+      ]
+  }
+ ```
+
+### Add an Item to the Cart
+
+Add an item specified by productId to the cart.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/products/:productId/cart
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "quantity": 1,
+    }
+ ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "productId": 1,
+      "quantity": 1,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+ ```
+
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "quantity": "Quantity is required",
+      }
+    }
+ ```
+
+* Error response: Couldn't find a product with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Product couldn't be found",
+      "statusCode": 404
+    }
+ ```
+
+
+### Edit an Item in the Cart
+
+Update and return an existing cart.
+
+* Require Authentication: true
+* Require proper authorization: Cart must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /api/cartItems/:cartItemId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "quantity": 2,
+    }
+ ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-20 10:06:40"
+    }
+ ```
+
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Validation error",
+      "statusCode": 400,
+      "errors": {
+        "quantity": "Quantity is required",
+      }
+    }
+ ```
+
+* Error response: Couldn't find a cart item with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Cart item couldn't be found",
+      "statusCode": 404
+    }
+ ```
+
+### Delete an Item in the Cart
+
+Delete an existing item.
+
+* Require Authentication: true
+* Require proper authorization: Cart must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/cartItems/:cartItemId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+ ```
+
+* Error response: Couldn't find a cart item with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Cart item couldn't be found",
+      "statusCode": 404
+    }
+ ```
+
+### Delete All the Items in the Cart
+
+Delete all the items in the cart.
+
+* Require Authentication: true
+* Require proper authorization: Cart must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/cartItems/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+ ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+ ```
